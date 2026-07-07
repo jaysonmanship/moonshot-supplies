@@ -1,5 +1,6 @@
 node_modules
 dist
+*.timestamp-*.mjs
 .env
 .env.*
 .DS_Store

@@ -5,7 +5,7 @@ import { createClient } from '@supabase/supabase-js'
 
 export default async () => {
   const webhook = process.env.SLACK_WEBHOOK_URL
-  const url = process.env.SUPABASE_URL
+  const url = process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL
   const key = process.env.SUPABASE_SECRET_KEY
   if (!webhook || !url || !key) return new Response('Not configured', { status: 200 })
 
